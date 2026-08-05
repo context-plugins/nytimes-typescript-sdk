@@ -31,7 +31,7 @@ const response: Response = {
     {
       webUrl: 'web_url8',
       snippet: 'snippet4',
-      printPage: 230,
+      printPage: 'print_page2',
       printSection: 'print_section6',
       source: 'source8',
       additionalProperties: {
@@ -41,7 +41,7 @@ const response: Response = {
     {
       webUrl: 'web_url8',
       snippet: 'snippet4',
-      printPage: 230,
+      printPage: 'print_page2',
       printSection: 'print_section6',
       source: 'source8',
       additionalProperties: {

@@ -16,7 +16,7 @@
 | `section` | `string \| undefined` | Optional | - |
 | `lastUpdated` | `string \| undefined` | Optional | - |
 | `numResults` | `number \| undefined` | Optional | - |
-| `results` | [`Article1[] \| undefined`](../../doc/models/article-1.md) | Optional | - |
+| `results` | [`Article2[] \| undefined`](../../doc/models/article-2.md) | Optional | - |
 | `additionalProperties` | `Record<string, unknown>` | Optional | - |
 
 ## Example

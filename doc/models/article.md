@@ -13,7 +13,7 @@
 |  --- | --- | --- | --- |
 | `webUrl` | `string \| undefined` | Optional | Article URL. |
 | `snippet` | `string \| undefined` | Optional | - |
-| `printPage` | `number \| undefined` | Optional | Page in print (e.g. 1). |
+| `printPage` | `string \| undefined` | Optional | Page in print (e.g. "1"). Empty string when not applicable. |
 | `printSection` | `string \| undefined` | Optional | Section in print (e.g. A). |
 | `source` | `string \| undefined` | Optional | - |
 | `multimedia` | [`Multimedia[] \| undefined`](../../doc/models/multimedia.md) | Optional | - |
@@ -38,7 +38,7 @@ import { Article } from 'nytimeslib';
 const article: Article = {
   webUrl: 'web_url8',
   snippet: 'snippet6',
-  printPage: 188,
+  printPage: 'print_page8',
   printSection: 'print_section4',
   source: 'source2',
   additionalProperties: {
