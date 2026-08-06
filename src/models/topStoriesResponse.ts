@@ -14,7 +14,7 @@ import {
   typedExpandoObject,
   unknown,
 } from '../schema.js';
-import { Article2, article2Schema } from './article2.js';
+import { Article1, article1Schema } from './article1.js';
 
 export interface TopStoriesResponse {
   status?: string;
@@ -22,7 +22,7 @@ export interface TopStoriesResponse {
   section?: string;
   lastUpdated?: string;
   numResults?: number;
-  results?: Article2[];
+  results?: Article1[];
   additionalProperties?: Record<string, unknown>;
 }
 
@@ -34,7 +34,7 @@ export const topStoriesResponseSchema: Schema<TopStoriesResponse> = lazy(() =>
       section: ['section', optional(string())],
       lastUpdated: ['last_updated', optional(string())],
       numResults: ['num_results', optional(number())],
-      results: ['results', optional(array(article2Schema))],
+      results: ['results', optional(array(article1Schema))],
     },
     'additionalProperties',
     optional(unknown())

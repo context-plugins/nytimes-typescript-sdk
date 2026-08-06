@@ -25,7 +25,7 @@ const response1: Response1 = {
     {
       webUrl: 'web_url8',
       snippet: 'snippet4',
-      printPage: 230,
+      printPage: 'print_page2',
       printSection: 'print_section6',
       source: 'source8',
       additionalProperties: {

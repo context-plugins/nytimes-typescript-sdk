@@ -13,7 +13,7 @@
 |  --- | --- | --- | --- |
 | `webUrl` | `string \| undefined` | Optional | Article URL. |
 | `snippet` | `string \| undefined` | Optional | - |
-| `printPage` | `number \| undefined` | Optional | Page in print (e.g. 1). |
+| `printPage` | `string \| undefined` | Optional | Page in print (e.g. "1"). Empty string when not applicable. |
 | `printSection` | `string \| undefined` | Optional | Section in print (e.g. A). |
 | `source` | `string \| undefined` | Optional | - |
 | `multimedia` | [`ArticleSearchMultimedia \| undefined`](../../doc/models/article-search-multimedia.md) | Optional | - |
@@ -37,7 +37,7 @@ import { ArticleSearchArticle } from 'nytimeslib';
 const articleSearchArticle: ArticleSearchArticle = {
   webUrl: 'web_url0',
   snippet: 'snippet6',
-  printPage: 254,
+  printPage: 'print_page4',
   printSection: 'print_section8',
   source: 'source0',
   additionalProperties: {

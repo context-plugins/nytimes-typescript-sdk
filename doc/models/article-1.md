@@ -11,23 +11,25 @@
 
 | Name | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `webUrl` | `string \| undefined` | Optional | Article URL. |
-| `snippet` | `string \| undefined` | Optional | - |
-| `printPage` | `number \| undefined` | Optional | Page in print (e.g. 1). |
-| `printSection` | `string \| undefined` | Optional | Section in print (e.g. A). |
-| `source` | `string \| undefined` | Optional | - |
-| `multimedia` | [`Multimedia[] \| undefined`](../../doc/models/multimedia.md) | Optional | - |
-| `headline` | [`Headline \| undefined`](../../doc/models/headline.md) | Optional | - |
-| `keywords` | [`Keyword[] \| undefined`](../../doc/models/keyword.md) | Optional | - |
-| `pubDate` | `string \| undefined` | Optional | Publication date. |
-| `documentType` | `string \| undefined` | Optional | Document type (article, multimedia). |
-| `newsDesk` | `string \| undefined` | Optional | Desk in the newsroom that worked on the story (Foreign, Metro, Sports, ...). |
-| `sectionName` | `string \| undefined` | Optional | Section that the article appeared in (New York, Sports, World, ...). |
-| `byline` | [`Byline \| undefined`](../../doc/models/byline.md) | Optional | - |
-| `typeOfMaterial` | `string \| undefined` | Optional | Type of asset (Correction, News, Op-Ed, Review, Video, ...). |
-| `id` | `string \| undefined` | Optional | - |
-| `wordCount` | `number \| undefined` | Optional | Number of words in the article. |
-| `uri` | `string \| undefined` | Optional | Uniquely identifies an asset. |
+| `section` | `string \| undefined` | Optional | - |
+| `subsection` | `string \| undefined` | Optional | - |
+| `title` | `string \| undefined` | Optional | - |
+| `abstract` | `string \| undefined` | Optional | - |
+| `url` | `string \| undefined` | Optional | - |
+| `uri` | `string \| undefined` | Optional | - |
+| `byline` | `string \| undefined` | Optional | - |
+| `itemType` | `string \| undefined` | Optional | - |
+| `updatedDate` | `string \| undefined` | Optional | - |
+| `createdDate` | `string \| undefined` | Optional | - |
+| `publishedDate` | `string \| undefined` | Optional | - |
+| `materialTypeFacet` | `string \| undefined` | Optional | - |
+| `kicker` | `string \| undefined` | Optional | - |
+| `desFacet` | `string[] \| undefined` | Optional | - |
+| `orgFacet` | `string[] \| undefined` | Optional | - |
+| `perFacet` | `string[] \| undefined` | Optional | - |
+| `geoFacet` | `string[] \| undefined` | Optional | - |
+| `multimedia` | [`Multimedium[] \| undefined`](../../doc/models/multimedium.md) | Optional | - |
+| `shortUrl` | `string \| undefined` | Optional | - |
 | `additionalProperties` | `Record<string, unknown>` | Optional | - |
 
 ## Example
@@ -36,11 +38,11 @@
 import { Article1 } from 'nytimeslib';
 
 const article1: Article1 = {
-  webUrl: 'web_url2',
-  snippet: 'snippet6',
-  printPage: 158,
-  printSection: 'print_section4',
-  source: 'source2',
+  section: 'section0',
+  subsection: 'subsection8',
+  title: 'title2',
+  abstract: 'abstract8',
+  url: 'url0',
   additionalProperties: {
     'exampleAdditionalProperty': { 'key1': 'val1', 'key2': 'val2' }
   },

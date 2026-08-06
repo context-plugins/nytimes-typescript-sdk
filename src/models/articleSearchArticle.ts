@@ -35,8 +35,8 @@ export interface ArticleSearchArticle {
   /** Article URL. */
   webUrl?: string;
   snippet?: string;
-  /** Page in print (e.g. 1). */
-  printPage?: number;
+  /** Page in print (e.g. "1"). Empty string when not applicable. */
+  printPage?: string;
   /** Section in print (e.g. A). */
   printSection?: string;
   source?: string;
@@ -67,7 +67,7 @@ export const articleSearchArticleSchema: Schema<ArticleSearchArticle> = lazy(
       {
         webUrl: ['web_url', optional(string())],
         snippet: ['snippet', optional(string())],
-        printPage: ['print_page', optional(number())],
+        printPage: ['print_page', optional(string())],
         printSection: ['print_section', optional(string())],
         source: ['source', optional(string())],
         multimedia: ['multimedia', optional(articleSearchMultimediaSchema)],
