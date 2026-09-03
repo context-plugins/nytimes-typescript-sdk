@@ -1,0 +1,21 @@
+import * as s from "../core/validation/index.js";
+import type { Schema } from "../core/validation/schema.js";
+import { sharedArticleSchema, type SharedArticle } from "./shared-article.js";
+
+export type SvcMostpopularV2SharedJsonResponse = {
+  status?: string;
+  copyright?: string;
+  numResults?: number;
+  results?: SharedArticle[];
+};
+
+export const svcMostpopularV2SharedJsonResponseSchema: Schema<SvcMostpopularV2SharedJsonResponse> =
+  s.object<SvcMostpopularV2SharedJsonResponse>({
+    status: s.optional(s.string()),
+    copyright: s.optional(s.string()),
+    numResults: s.optional(s.number()),
+    results: s.optional(s.array(s.lazy(() => sharedArticleSchema))),
+    _keysMap: {
+      numResults: "num_results",
+    },
+  });
