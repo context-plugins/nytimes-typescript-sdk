@@ -11,6 +11,6 @@ export type Keyword = {
 export const keywordSchema: Schema<Keyword> = s.object<Keyword>({
   name: s.optional(s.string()),
   value: s.optional(s.string()),
-  rank: s.optional(s.number()),
+  rank: s.optional(s.int()),
   major: s.optional(s.string()),
 });

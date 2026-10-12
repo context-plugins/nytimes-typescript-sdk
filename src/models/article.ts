@@ -6,22 +6,32 @@ import { keywordSchema, type Keyword } from "./keyword.js";
 import { multimediaSchema, type Multimedia } from "./multimedia.js";
 
 export type Article = {
+  /** Article URL. */
   webUrl?: string;
   snippet?: string;
+  /** Page in print (e.g. "1"). Empty string when not applicable. */
   printPage?: string;
+  /** Section in print (e.g. A). */
   printSection?: string;
   source?: string;
   multimedia?: Multimedia[];
   headline?: Headline;
   keywords?: Keyword[];
+  /** Publication date. */
   pubDate?: string;
+  /** Document type (article, multimedia). */
   documentType?: string;
+  /** Desk in the newsroom that worked on the story (Foreign, Metro, Sports, ...). */
   newsDesk?: string;
+  /** Section that the article appeared in (New York, Sports, World, ...). */
   sectionName?: string;
   byline?: Byline;
+  /** Type of asset (Correction, News, Op-Ed, Review, Video, ...). */
   typeOfMaterial?: string;
   id?: string;
+  /** Number of words in the article. */
   wordCount?: number;
+  /** Uniquely identifies an asset. */
   uri?: string;
 };
 
@@ -41,7 +51,7 @@ export const articleSchema: Schema<Article> = s.object<Article>({
   byline: s.optional(s.lazy(() => bylineSchema)),
   typeOfMaterial: s.optional(s.string()),
   id: s.optional(s.string()),
-  wordCount: s.optional(s.number()),
+  wordCount: s.optional(s.int()),
   uri: s.optional(s.string()),
   _keysMap: {
     webUrl: "web_url",

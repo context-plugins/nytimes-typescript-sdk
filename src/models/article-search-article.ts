@@ -6,21 +6,31 @@ import { articleSearchKeywordSchema, type ArticleSearchKeyword } from "./article
 import { articleSearchMultimediaSchema, type ArticleSearchMultimedia } from "./article-search-multimedia.js";
 
 export type ArticleSearchArticle = {
+  /** Article URL. */
   webUrl?: string;
   snippet?: string;
+  /** Page in print (e.g. "1"). Empty string when not applicable. */
   printPage?: string;
+  /** Section in print (e.g. A). */
   printSection?: string;
   source?: string;
   multimedia?: ArticleSearchMultimedia;
   headline?: ArticleSearchHeadline;
   keywords?: ArticleSearchKeyword[];
+  /** Publication date. */
   pubDate?: string;
+  /** Document type (article, multimedia). */
   documentType?: string;
+  /** Desk in the newsroom that worked on the story (Business, Foreign, Metro, ...). */
   desk?: string;
+  /** Section that the article appeared in (Arts, New York, World, ...). */
   sectionName?: string;
   byline?: ArticleSearchByline;
+  /** Type of asset (Correction, News, Op-Ed, Review, Video, ...). */
   typeOfMaterial?: string;
+  /** Number of words in the article. */
   wordCount?: number;
+  /** Uniquely identifies an asset. */
   uri?: string;
 };
 
@@ -39,7 +49,7 @@ export const articleSearchArticleSchema: Schema<ArticleSearchArticle> = s.object
   sectionName: s.optional(s.string()),
   byline: s.optional(s.lazy(() => articleSearchBylineSchema)),
   typeOfMaterial: s.optional(s.string()),
-  wordCount: s.optional(s.number()),
+  wordCount: s.optional(s.int()),
   uri: s.optional(s.string()),
   _keysMap: {
     webUrl: "web_url",

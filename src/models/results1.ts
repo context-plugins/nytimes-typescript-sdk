@@ -3,8 +3,11 @@ import type { Schema } from "../core/validation/schema.js";
 import { listSchema, type List } from "./list.js";
 
 export type Results1 = {
+  /** When the lists were in print. */
   publishedDate?: string;
+  /** Date of previous overview if exists. */
   previousPublishedDate?: string;
+  /** Date of next overview if exists. */
   nextPublishedDate?: string;
   lists?: List[];
 };

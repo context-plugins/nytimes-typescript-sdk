@@ -17,7 +17,7 @@ export const svcTopstoriesV2JsonResponseSchema: Schema<SvcTopstoriesV2JsonRespon
     copyright: s.optional(s.string()),
     section: s.optional(s.string()),
     lastUpdated: s.optional(s.string()),
-    numResults: s.optional(s.number()),
+    numResults: s.optional(s.int()),
     results: s.optional(s.array(s.lazy(() => article1Schema))),
     _keysMap: {
       lastUpdated: "last_updated",

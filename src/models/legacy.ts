@@ -9,6 +9,6 @@ export type Legacy = {
 
 export const legacySchema: Schema<Legacy> = s.object<Legacy>({
   xlarge: s.optional(s.string()),
-  xlargewidth: s.optional(s.number()),
-  xlargeheight: s.optional(s.number()),
+  xlargewidth: s.optional(s.int()),
+  xlargeheight: s.optional(s.int()),
 });

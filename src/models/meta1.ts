@@ -6,5 +6,5 @@ export type Meta1 = {
 };
 
 export const meta1Schema: Schema<Meta1> = s.object<Meta1>({
-  hits: s.optional(s.number()),
+  hits: s.optional(s.int()),
 });

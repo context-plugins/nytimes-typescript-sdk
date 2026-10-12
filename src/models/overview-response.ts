@@ -12,7 +12,7 @@ export type OverviewResponse = {
 export const overviewResponseSchema: Schema<OverviewResponse> = s.object<OverviewResponse>({
   status: s.optional(s.string()),
   copyright: s.optional(s.string()),
-  numResults: s.optional(s.number()),
+  numResults: s.optional(s.int()),
   results: s.optional(s.lazy(() => results1Schema)),
   _keysMap: {
     numResults: "num_results",

@@ -12,7 +12,7 @@ export type ListResponse = {
 export const listResponseSchema: Schema<ListResponse> = s.object<ListResponse>({
   status: s.optional(s.string()),
   copyright: s.optional(s.string()),
-  numResults: s.optional(s.number()),
+  numResults: s.optional(s.int()),
   results: s.optional(s.lazy(() => resultsSchema)),
   _keysMap: {
     numResults: "num_results",

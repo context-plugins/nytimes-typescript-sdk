@@ -9,6 +9,6 @@ export type Image = {
 
 export const imageSchema: Schema<Image> = s.object<Image>({
   url: s.optional(s.string()),
-  height: s.optional(s.number()),
-  width: s.optional(s.number()),
+  height: s.optional(s.int()),
+  width: s.optional(s.int()),
 });

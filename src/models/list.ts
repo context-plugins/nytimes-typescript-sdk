@@ -3,8 +3,11 @@ import type { Schema } from "../core/validation/schema.js";
 import { bookSchema, type Book } from "./book.js";
 
 export type List = {
+  /** Display name for the list. */
   displayName?: string;
+  /** List name encoded for the URL path. */
   listNameEncoded?: string;
+  /** How often the list is updated (WEEKLY or MONTHLY). */
   updated?: string;
   books?: Book[];
 };

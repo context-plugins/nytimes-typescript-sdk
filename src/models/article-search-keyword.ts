@@ -10,5 +10,5 @@ export type ArticleSearchKeyword = {
 export const articleSearchKeywordSchema: Schema<ArticleSearchKeyword> = s.object<ArticleSearchKeyword>({
   name: s.optional(s.string()),
   value: s.optional(s.string()),
-  rank: s.optional(s.number()),
+  rank: s.optional(s.int()),
 });

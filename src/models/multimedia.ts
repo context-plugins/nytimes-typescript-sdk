@@ -16,14 +16,14 @@ export type Multimedia = {
 };
 
 export const multimediaSchema: Schema<Multimedia> = s.object<Multimedia>({
-  rank: s.optional(s.number()),
+  rank: s.optional(s.int()),
   subtype: s.optional(s.string()),
   caption: s.optional(s.string()),
   credit: s.optional(s.string()),
   type: s.optional(s.string()),
   url: s.optional(s.string()),
-  height: s.optional(s.number()),
-  width: s.optional(s.number()),
+  height: s.optional(s.int()),
+  width: s.optional(s.int()),
   legacy: s.optional(s.lazy(() => legacySchema)),
   cropName: s.optional(s.string()),
   _keysMap: {

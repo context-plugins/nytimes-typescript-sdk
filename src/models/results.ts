@@ -4,11 +4,17 @@ import { bookSchema, type Book } from "./book.js";
 import { correctionSchema, type Correction } from "./correction.js";
 
 export type Results = {
+  /** Display name for the list. */
   displayName?: string;
+  /** List name encoded for the URL path. */
   listNameEncoded?: string;
+  /** When the list was in print. */
   publishedDate?: string;
+  /** How often the list is updated (WEEKLY or MONTHLY). */
   updated?: string;
+  /** Date of previous list if exists. */
   previousPublishedDate?: string;
+  /** Date of next list if exists. */
   nextPublishedDate?: string;
   books?: Book[];
   corrections?: Correction[];

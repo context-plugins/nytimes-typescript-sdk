@@ -8,7 +8,7 @@ export type Meta = {
 };
 
 export const metaSchema: Schema<Meta> = s.object<Meta>({
-  hits: s.optional(s.number()),
-  offset: s.optional(s.number()),
-  time: s.optional(s.number()),
+  hits: s.optional(s.int()),
+  offset: s.optional(s.int()),
+  time: s.optional(s.int()),
 });

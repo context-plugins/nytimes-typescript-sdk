@@ -20,5 +20,5 @@ export const personSchema: Schema<Person> = s.object<Person>({
   title: s.optional(s.string()),
   role: s.optional(s.string()),
   organization: s.optional(s.string()),
-  rank: s.optional(s.number()),
+  rank: s.optional(s.int()),
 });

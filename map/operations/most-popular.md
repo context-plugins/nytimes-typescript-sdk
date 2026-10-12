@@ -4,7 +4,7 @@
 
 Accessor: `client.mostPopular` · Source: `src/resources/most-popular.ts` · 4 operations · Request and error types: namespace `MostPopular`
 
-**Type sources**: every type an operation names, with the file that declares it and the schema value exported beside it. Import every name from `the-new-york-times-apis`; the `Source` path is where to **read** the shape, never what to import. `ResponseError` and the runtime error family are excluded — see sdk-map.md.
+**Type sources**: every type an operation names, with the file that declares it and the schema value exported beside it. Import every name from `the-new-york-times-apis`; the `Source` path is where to **read** the shape, never what to import. `ApiError`, the runtime error family and the file vocabulary are excluded — see sdk-map.md.
 
 ### getMostEmailedArticles
 
@@ -13,7 +13,7 @@ Accessor: `client.mostPopular` · Source: `src/resources/most-popular.ts` · 4 o
 - **Auth**: `apikey`
 - **Request body**: none — no `Content-Type` header is sent
 - **Returns**: `SvcMostpopularV2EmailedJsonResponse`
-- **Error**: `MostPopular.GetMostEmailedArticlesError` — **typed arms**, narrowed on `err.payload.kind`
+- **Error**: `TheNewYorkTimesApIsError` with `kind: "api"`, an instance of `MostPopular.GetMostEmailedArticlesError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error401"` [401] no body · `"error429"` [429] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
 **Fields** — `MostPopular.GetMostEmailedArticlesRequest` (1):
@@ -34,7 +34,7 @@ Accessor: `client.mostPopular` · Source: `src/resources/most-popular.ts` · 4 o
 - **Auth**: `apikey`
 - **Request body**: none — no `Content-Type` header is sent
 - **Returns**: `SvcMostpopularV2SharedJsonResponse`
-- **Error**: `MostPopular.GetMostSharedArticlesError` — **typed arms**, narrowed on `err.payload.kind`
+- **Error**: `TheNewYorkTimesApIsError` with `kind: "api"`, an instance of `MostPopular.GetMostSharedArticlesError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error401"` [401] no body · `"error429"` [429] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
 **Fields** — `MostPopular.GetMostSharedArticlesRequest` (1):
@@ -55,7 +55,7 @@ Accessor: `client.mostPopular` · Source: `src/resources/most-popular.ts` · 4 o
 - **Auth**: `apikey`
 - **Request body**: none — no `Content-Type` header is sent
 - **Returns**: `SvcMostpopularV2SharedJsonResponse`
-- **Error**: `MostPopular.GetMostSharedArticlesByTypeError` — **typed arms**, narrowed on `err.payload.kind`
+- **Error**: `TheNewYorkTimesApIsError` with `kind: "api"`, an instance of `MostPopular.GetMostSharedArticlesByTypeError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error401"` [401] no body · `"error429"` [429] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
 **Fields** — `MostPopular.GetMostSharedArticlesByTypeRequest` (2):
@@ -78,7 +78,7 @@ Accessor: `client.mostPopular` · Source: `src/resources/most-popular.ts` · 4 o
 - **Auth**: `apikey`
 - **Request body**: none — no `Content-Type` header is sent
 - **Returns**: `SvcMostpopularV2ViewedJsonResponse`
-- **Error**: `MostPopular.GetMostViewedArticlesError` — **typed arms**, narrowed on `err.payload.kind`
+- **Error**: `TheNewYorkTimesApIsError` with `kind: "api"`, an instance of `MostPopular.GetMostViewedArticlesError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error401"` [401] no body · `"error429"` [429] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
 **Fields** — `MostPopular.GetMostViewedArticlesRequest` (1):

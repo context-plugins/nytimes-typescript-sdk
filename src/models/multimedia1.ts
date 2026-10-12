@@ -15,8 +15,8 @@ export type Multimedia1 = {
 export const multimedia1Schema: Schema<Multimedia1> = s.object<Multimedia1>({
   url: s.optional(s.string()),
   format: s.optional(s.string()),
-  height: s.optional(s.number()),
-  width: s.optional(s.number()),
+  height: s.optional(s.int()),
+  width: s.optional(s.int()),
   type: s.optional(s.string()),
   subtype: s.optional(s.string()),
   caption: s.optional(s.string()),
